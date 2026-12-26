@@ -13,6 +13,19 @@
       "checksum": "f8bcdcb34d06631cdc307df6a4b5aab83c09bb1fc6eb839470f4ddfbea02f4d9",
       "author": "Fenix46 / EchoStretch",
       "source": "https://github.com/Fenix46/kstuff-ng-14.xx"
+    },
+    {
+      "id": "elnino-autoloader",
+      "name": "ElNino 1-Tap Launcher (install once)",
+      "filename": "eymenhuda-elninoautoloader.elf",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.5/eymenhuda-elninoautoloader.elf",
+      "description": "Run ONCE to install a home-screen ElNino app. After a cold boot, tap it: offline jailbreak -> Payload Manager -> your autoload sequence. FW 14.00-14.42.",
+      "version": "v1.0.5",
+      "last_update": "2026-12-26",
+      "category": "Loaders",
+      "checksum": "55a6cbf5a974d3efe01324bb8bffa86e62aae25eebb4eca08c8efeef4625565e",
+      "author": "eymenhuda",
+      "source": "https://github.com/eymenhuda/elnino-autoloader"
     }
   ]
 }
